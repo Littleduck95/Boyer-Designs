@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+<script>document.documentElement.classList.add("js")</script>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -119,7 +120,7 @@
   <script>
     document.getElementById('yr').textContent = new Date().getFullYear();
     const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('in')), { threshold: .15 });
-    document.querySelectorAll('.project, .steps li, .section-head').forEach(el => io.observe(el));
+    document.querySelectorAll('.project, .steps li, .section-head').forEach(el => { el.classList.add('reveal'); io.observe(el); });
   </script>
 </body>
 </html>
