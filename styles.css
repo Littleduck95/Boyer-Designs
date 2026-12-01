@@ -115,6 +115,7 @@ h2 { font-size: clamp(36px, 5.5vw, 72px); }
 .swatches i { width: 28px; height: 28px; border-radius: 50%; background: var(--c); border: 2px solid rgba(255,255,255,.5); }
 
 .poster--mads { background: #2B1030; color: #FFF6E0; }
+.shot { display: block; width: 100%; height: calc(100% - 34px); object-fit: cover; object-position: top; border-radius: 0 0 20px 20px; }
 .poster--mads .poster-kicker { color: #FFE14D; }
 .poster--mads .poster-title { font-family: "Shrikhand", cursive; color: #FFE14D; }
 
