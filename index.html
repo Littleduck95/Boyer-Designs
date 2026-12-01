@@ -42,7 +42,7 @@
       </svg>
       <p class="eyebrow">Web design for hair stylists</p>
       <h1>Websites as<br>good as your <em>work</em>.</h1>
-      <p class="lede">You spend hours perfecting every foil and every blend. Your website should show it off, and fill your chair while you're behind it.</p>
+      <p class="lede">You got into hair because you love making people feel amazing, not to chase the algorithm or answer DMs at midnight. I build a site that shows off your work, gets you found, and fills your chair while you do what you love.</p>
       <div class="hero-cta">
         <a href="#work" class="btn">See the portfolio</a>
         <a href="#contact" class="link">Start your site →</a>
@@ -106,6 +106,21 @@
       </article>
     </section>
 
+    <section class="fears">
+      <div class="section-head">
+        <p class="eyebrow">Sound familiar?</p>
+        <h2>Let's take that <em>off your plate</em>.</h2>
+      </div>
+      <ul class="fear-list">
+        <li><p class="fear">"New clients can't find me."</p><p>Instagram barely shows up on Google. Your site does, so when someone nearby searches "balayage near me," it's you they find.</p></li>
+        <li><p class="fear">"I answer the same DMs all day."</p><p>Prices, deposits, policies and parking live on one link. Send it once and get back to the chair.</p></li>
+        <li><p class="fear">"What if Instagram changes, or I get hacked?"</p><p>Your site and your domain are yours. Whatever happens to an app, clients can still find and book you.</p></li>
+        <li><p class="fear">"The wrong clients keep booking."</p><p>Show only the work you want more of, with clear pricing, so the right guests book and the bargain hunters don't.</p></li>
+        <li><p class="fear">"I'm not a tech person."</p><p>You don't have to be. I handle the design, domain, hosting and updates. You just do hair.</p></li>
+        <li class="fear-cta"><p class="fear-cta-title">Worried about something else?</p><p>Tell me. If your site can fix it, I'll build it in.</p><a href="https://ig.me/m/brock_boyer" target="_blank" rel="noopener" class="btn btn--light">DM me</a></li>
+      </ul>
+    </section>
+
     <section id="process" class="process">
       <div class="section-head">
         <p class="eyebrow">How it works</p>
@@ -114,7 +129,7 @@
       <ol class="steps">
         <li><span>01</span><h4>Consult</h4><p>We talk about your clients, your specialties, and the vibe of your chair.</p></li>
         <li><span>02</span><h4>Design</h4><p>A custom look built around your brand and your best work. No templates.</p></li>
-        <li><span>03</span><h4>Launch</h4><p>Fast, mobile-friendly, and easy for new clients to find and book.</p></li>
+        <li><span>03</span><h4>Launch</h4><p>Your site goes live, new clients find and book you, and you get back to doing what you love.</p></li>
       </ol>
     </section>
 
@@ -137,7 +152,7 @@
           <span class="plus">+</span>
           <div class="price"><span class="amt">$20</span><span class="per">/mo hosting &amp; care</span></div>
         </div>
-        <p class="price-sub">Month to month, no contract. Pay yearly for $200 and get 2 months free.</p>
+        <p class="price-sub">Month to month, no contract, no tech skills needed. Pay yearly for $200 and get 2 months free.</p>
         <ul class="includes">
           <li>A custom site on your own domain, designed around your brand</li>
           <li>Services and prices, gallery, reviews, hours, FAQ, directions and Instagram</li>
@@ -161,8 +176,8 @@
 
     <section id="contact" class="contact">
       <svg class="scissors" viewBox="0 0 64 64" aria-hidden="true"><circle cx="16" cy="48" r="9"/><circle cx="48" cy="48" r="9"/><path d="M22 41 L46 6 M42 41 L18 6"/></svg>
-      <h2>Ready for a site<br>that <em>books</em> clients?</h2>
-      <p>DM me on Instagram and tell me about your chair. I'll get back to you within a day.</p>
+      <h2>Less time on your phone.<br>More time <em>behind the chair</em>.</h2>
+      <p>DM me on Instagram and tell me about your chair. I'll get back to you within a day, no pressure.</p>
       <div class="contact-cta">
         <a href="https://ig.me/m/brock_boyer" target="_blank" rel="noopener" class="btn btn--light">DM me @brock_boyer</a>
         <a href="mailto:hello@example.com" class="link link--light">or send an email</a>
@@ -183,7 +198,7 @@
   <script>
     document.getElementById('yr').textContent = new Date().getFullYear();
     const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('in')), { threshold: .15 });
-    document.querySelectorAll('.project, .steps li, .section-head').forEach(el => { el.classList.add('reveal'); io.observe(el); });
+    document.querySelectorAll('.project, .steps li, .fear-list li, .section-head').forEach(el => { el.classList.add('reveal'); io.observe(el); });
   </script>
 </body>
 </html>
